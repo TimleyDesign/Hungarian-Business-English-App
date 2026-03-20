@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hungarian Business English Coach</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- API Key Modal -->
+  <div id="api-modal" class="modal-overlay" style="display:none;">
+    <div class="modal-box">
+      <h3>Gemini API Key</h3>
+      <p>Enter your Google Gemini API key to enable AI-powered conversations in Module 3. Your key is stored locally in your browser and never shared.</p>
+      <input type="password" id="api-key-input" class="api-key-input" placeholder="AIza..." />
+      <div class="modal-actions">
+        <button onclick="App.saveApiKey()" class="modal-btn-primary">Save Key</button>
+        <button onclick="App.closeApiModal()" class="modal-btn-secondary">Cancel</button>
+      </div>
+      <p class="modal-hint">Get your free key at <strong>aistudio.google.com</strong> → Get API key</p>
+    </div>
+  </div>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="header-flag">&#127469;&#127468;</div>
+      <div class="header-text">
+        <h1>Hungarian Business English Coach</h1>
+        <p>Master Professional English Through Hungarian Business Culture</p>
+      </div>
+      <button class="api-settings-btn" id="api-settings-btn" onclick="App.openApiModal()" title="Configure Claude API Key">
+        <span id="api-status-dot" class="api-dot api-dot-off"></span>
+        AI Settings
+      </button>
+    </div>
+  </header>
+
+  <nav class="module-nav">
+    <div class="nav-inner">
+      <button class="nav-btn active" data-module="1">
+        <span class="nav-icon">&#128218;</span>
+        <span class="nav-title">Module 1</span>
+        <span class="nav-sub">Learn the Culture</span>
+      </button>
+      <button class="nav-btn" data-module="2">
+        <span class="nav-icon">&#9999;&#65039;</span>
+        <span class="nav-title">Module 2</span>
+        <span class="nav-sub">Vocabulary Quiz</span>
+      </button>
+      <button class="nav-btn" data-module="3">
+        <span class="nav-icon">&#128172;</span>
+        <span class="nav-title">Module 3</span>
+        <span class="nav-sub">Simulate a Conversation</span>
+      </button>
+      <button class="nav-btn" data-module="4">
+        <span class="nav-icon">&#127914;</span>
+        <span class="nav-title">Module 4</span>
+        <span class="nav-sub">Culture Dilemmas</span>
+      </button>
+      <button class="nav-btn" data-module="5">
+        <span class="nav-icon">&#128202;</span>
+        <span class="nav-title">Dashboard</span>
+        <span class="nav-sub">Your Progress</span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="app-main">
+    <div id="module-container"></div>
+  </main>
+
+  <footer class="app-footer">
+    <p>Hungarian Business English Coach &bull; Commercial Economics Study Aid</p>
+  </footer>
+
+  <script src="js/content.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/module1.js"></script>
+  <script src="js/module2.js"></script>
+  <script src="js/module3.js"></script>
+  <script src="js/module4.js"></script>
+  <script src="js/module5.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
